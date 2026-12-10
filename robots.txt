@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://links.webarastudio.com/sitemap.xml

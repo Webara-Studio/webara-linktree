@@ -26,8 +26,9 @@ h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.65r
 .link-card:hover, .link-card:focus-visible { background: var(--surface-hover); border-color: var(--gold); transform: translateY(-4px) scale(1.008); box-shadow: var(--shadow); outline: none; }
 .link-primary { border-color: rgba(210,168,75,.6); }
 .link-featured .link-icon { color: var(--emerald); border-color: rgba(82,182,154,.35); }
-.link-icon { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 14px; color: var(--gold-bright); border: 1px solid var(--border); font-family: 'Space Grotesk', sans-serif; font-size: 1.25rem; }
-.icon-studio { background: linear-gradient(135deg, var(--gold), var(--gold-bright)); color: #152226; font-weight: 700; border: 0; }
+.link-icon { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 14px; color: var(--gold-bright); border: 1px solid var(--border); }
+.icon-glyph { display: block; width: 23px; height: 23px; background: currentColor; -webkit-mask: var(--icon-url) center / contain no-repeat; mask: var(--icon-url) center / contain no-repeat; }
+.icon-studio { background: linear-gradient(135deg, var(--gold), var(--gold-bright)); color: #152226; border: 0; }
 .link-text { min-width: 0; display: grid; gap: .18rem; }
 .link-text strong { font-family: 'Space Grotesk', sans-serif; font-size: .98rem; letter-spacing: -.01em; }
 .link-text small { color: var(--muted); font-size: .78rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -38,5 +39,5 @@ h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.65r
 .reveal { opacity: 0; transform: translateY(12px); animation: rise .65s cubic-bezier(.2,.75,.25,1) forwards; animation-delay: var(--delay, 0ms); }
 @keyframes rise { to { opacity: 1; transform: translateY(0); } }
 @media (min-width: 560px) { .theme-label { display: inline; } }
-@media (max-width: 430px) { .page-shell { width: min(100% - 1.25rem, 620px); padding-top: 2rem; } .profile { grid-template-columns: 62px 1fr auto; gap: .75rem; } .brand-mark { width: 62px; height: 62px; border-radius: 20px; padding: 8px; } .brand-mark img { border-radius: 14px; } .intro { font-size: .82rem; } .theme-toggle { padding: .5rem .58rem; } .link-card { min-height: 72px; grid-template-columns: 40px 1fr 20px; padding: .75rem .8rem .75rem .7rem; gap: .7rem; border-radius: 16px; } .link-icon { width: 40px; height: 40px; border-radius: 12px; } .link-text small { font-size: .72rem; } }
+@media (max-width: 430px) { .page-shell { width: min(100% - 1.25rem, 620px); padding-top: 2rem; } .profile { grid-template-columns: 62px 1fr auto; gap: .75rem; } .brand-mark { width: 62px; height: 62px; border-radius: 20px; padding: 8px; } .brand-mark img { border-radius: 14px; } .intro { font-size: .82rem; } .theme-toggle { padding: .5rem .58rem; } .link-card { min-height: 72px; grid-template-columns: 40px 1fr 20px; padding: .75rem .8rem .75rem .7rem; gap: .7rem; border-radius: 16px; } .link-icon { width: 40px; height: 40px; border-radius: 12px; } .icon-glyph { width: 21px; height: 21px; } .link-text small { font-size: .72rem; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
